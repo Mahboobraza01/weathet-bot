@@ -42,7 +42,7 @@ async function getWeatherInfo(city) {
       alert += '❄ Cold Weather Alert: Cold weather! Wear warm clothes!\n';
     }
    result.alert=alert || "No alerts at the moment";
-  console.log(result);
+  // console.log(result);
     return result;
   } catch (err) {
     console.log(err.message);
@@ -77,4 +77,5 @@ Condition: ${weatherData.weather}`);
 });
 
 bot.launch();
+
 console.log('Weather bot running...', new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }));
